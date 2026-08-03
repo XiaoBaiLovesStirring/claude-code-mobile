@@ -1,0 +1,242 @@
+/* ============================================================
+   Claude Code Mobile — 主题系统
+   三套主题：海天蓝 / 墨绿 / 橙红
+   ============================================================ */
+
+/* ── 基础变量 (海天蓝 - 默认主题) ── */
+:root,
+[data-theme="ocean"] {
+  /* 主色调 */
+  --primary: #3B82F6;
+  --primary-light: #EFF6FF;
+  --primary-hover: #2563EB;
+  --primary-active: #1D4ED8;
+  --primary-text: #1E3A8A;
+
+  /* 强调色 */
+  --accent: #06B6D4;
+  --accent-light: #ECFEFF;
+
+  /* 表面 */
+  --bg: #F0F4FF;
+  --bg-card: #FFFFFF;
+  --bg-input: #F8FAFC;
+  --bg-hover: #F1F5F9;
+  --bg-overlay: rgba(15, 23, 42, 0.5);
+
+  /* 文字 */
+  --text: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  /* 边框 */
+  --border: #E2E8F0;
+  --border-light: #F1F5F9;
+
+  /* 消息气泡 */
+  --bubble-user: #3B82F6;
+  --bubble-user-text: #FFFFFF;
+  --bubble-ai: #FFFFFF;
+  --bubble-ai-text: #0F172A;
+  --bubble-ai-border: #E2E8F0;
+
+  /* 状态色 */
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --info: #3B82F6;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.07), 0 2px 4px -2px rgba(0,0,0,0.05);
+  --shadow-lg: 0 10px 25px -5px rgba(0,0,0,0.1), 0 8px 10px -6px rgba(0,0,0,0.05);
+
+  /* 圆角 */
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 22px;
+  --radius-full: 999px;
+
+  /* 间距 */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space: 12px;
+  --space-md: 16px;
+  --space-lg: 20px;
+  --space-xl: 24px;
+
+  /* 字体 */
+  --font: 'Noto Sans CJK SC', 'PingFang SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', monospace;
+
+  /* 字号 */
+  --text-xs: 11px;
+  --text-sm: 13px;
+  --text-base: 15px;
+  --text-md: 17px;
+  --text-lg: 20px;
+  --text-xl: 24px;
+
+  /* 动画 */
+  --ease: cubic-bezier(0.4, 0, 0.2, 1);
+  --transition: 200ms var(--ease);
+}
+
+/* ── 墨绿主题 ── */
+[data-theme="forest"] {
+  --primary: #059669;
+  --primary-light: #ECFDF5;
+  --primary-hover: #047857;
+  --primary-active: #065F46;
+  --primary-text: #064E3B;
+
+  --accent: #14B8A6;
+  --accent-light: #F0FDFA;
+
+  --bg: #F0FDF4;
+  --bg-card: #FFFFFF;
+  --bg-input: #F8FAFC;
+  --bg-hover: #F1F5F9;
+  --bg-overlay: rgba(15, 23, 42, 0.5);
+
+  --text: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  --border: #D1FAE5;
+  --border-light: #ECFDF5;
+
+  --bubble-user: #059669;
+  --bubble-user-text: #FFFFFF;
+  --bubble-ai: #FFFFFF;
+  --bubble-ai-text: #0F172A;
+  --bubble-ai-border: #D1FAE5;
+
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --info: #059669;
+}
+
+/* ── 橙红主题 ── */
+[data-theme="sunset"] {
+  --primary: #F97316;
+  --primary-light: #FFF7ED;
+  --primary-hover: #EA580C;
+  --primary-active: #C2410C;
+  --primary-text: #7C2D12;
+
+  --accent: #EF4444;
+  --accent-light: #FEF2F2;
+
+  --bg: #FFF7ED;
+  --bg-card: #FFFFFF;
+  --bg-input: #F8FAFC;
+  --bg-hover: #F1F5F9;
+  --bg-overlay: rgba(15, 23, 42, 0.5);
+
+  --text: #0F172A;
+  --text-secondary: #475569;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  --border: #FED7AA;
+  --border-light: #FFF7ED;
+
+  --bubble-user: #F97316;
+  --bubble-user-text: #FFFFFF;
+  --bubble-ai: #FFFFFF;
+  --bubble-ai-text: #0F172A;
+  --bubble-ai-border: #FED7AA;
+
+  --success: #10B981;
+  --warning: #F59E0B;
+  --danger: #EF4444;
+  --info: #F97316;
+}
+
+/* ── 深色模式覆盖 ── */
+@media (prefers-color-scheme: dark) {
+  :root,
+  [data-theme="ocean"] {
+    --bg: #0F172A;
+    --bg-card: #1E293B;
+    --bg-input: #334155;
+    --bg-hover: #334155;
+    --bg-overlay: rgba(0, 0, 0, 0.7);
+
+    --text: #F1F5F9;
+    --text-secondary: #CBD5E1;
+    --text-muted: #64748B;
+    --text-inverse: #0F172A;
+
+    --border: #334155;
+    --border-light: #1E293B;
+
+    --bubble-user: #3B82F6;
+    --bubble-user-text: #FFFFFF;
+    --bubble-ai: #1E293B;
+    --bubble-ai-text: #F1F5F9;
+    --bubble-ai-border: #334155;
+
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.4);
+    --shadow-lg: 0 10px 25px -5px rgba(0,0,0,0.5);
+  }
+
+  [data-theme="forest"] {
+    --bg: #0F172A;
+    --bg-card: #1E293B;
+    --bg-input: #334155;
+    --bg-hover: #334155;
+    --bg-overlay: rgba(0, 0, 0, 0.7);
+
+    --text: #F1F5F9;
+    --text-secondary: #CBD5E1;
+    --text-muted: #64748B;
+    --text-inverse: #0F172A;
+
+    --border: #064E3B;
+    --border-light: #1E293B;
+
+    --bubble-user: #059669;
+    --bubble-user-text: #FFFFFF;
+    --bubble-ai: #1E293B;
+    --bubble-ai-text: #F1F5F9;
+    --bubble-ai-border: #334155;
+
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.4);
+    --shadow-lg: 0 10px 25px -5px rgba(0,0,0,0.5);
+  }
+
+  [data-theme="sunset"] {
+    --bg: #0F172A;
+    --bg-card: #1E293B;
+    --bg-input: #334155;
+    --bg-hover: #334155;
+    --bg-overlay: rgba(0, 0, 0, 0.7);
+
+    --text: #F1F5F9;
+    --text-secondary: #CBD5E1;
+    --text-muted: #64748B;
+    --text-inverse: #0F172A;
+
+    --border: #7C2D12;
+    --border-light: #1E293B;
+
+    --bubble-user: #F97316;
+    --bubble-user-text: #FFFFFF;
+    --bubble-ai: #1E293B;
+    --bubble-ai-text: #F1F5F9;
+    --bubble-ai-border: #334155;
+
+    --shadow-sm: 0 1px 2px rgba(0,0,0,0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0,0,0,0.4);
+    --shadow-lg: 0 10px 25px -5px rgba(0,0,0,0.5);
+  }
+}
